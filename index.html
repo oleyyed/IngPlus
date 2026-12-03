@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IngPlus | Sistem Monitoring Infus Berbasis IoT</title>
+<meta name="description" content="IngPlus: sistem monitoring infus berbasis Internet of Things. Capstone Teknik Elektro Universitas Jenderal Soedirman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="atas">
+  <div class="wrap">
+    <nav class="bar" aria-label="Navigasi utama">
+      <a class="merek" href="#atas-halaman">
+        <img src="img/logo unsoed.webp" alt="Logo Universitas Jenderal Soedirman" width="44" height="44">
+        <span><b>Universitas Jenderal Soedirman</b><small>Teknik Elektro, Fakultas Teknik</small></span>
+      </a>
+      <ul class="menu">
+        <li><a href="#tim">Tim</a></li>
+        <li><a href="#fitur">Fitur</a></li>
+        <li><a href="#demo">Demo</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a class="btn kecil-btn" href="#demo">Lihat demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="atas-halaman">
+<!-- Judul -->
+<section class="judul wrap">
+  <div class="kotak-judul">
+  <p class="kecil">Capstone Project | Electrical Engineering</p>
+  <h1 data-split>Ing<em>Plus</em></h1>
+  <p class="sub">Sistem Monitoring Infus Berbasis Internet of Things (IoT)</p>
+</div>
+</section>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap dua-kolom">
+    <div>
+      <p class="kecil">Capstone Project</p>
+      <h2 data-split>Smart <em>Healthcare</em></h2>
+      <p class="isi">Sistem monitoring berbasis IoT yang membantu perawat memantau infus dan kondisi pasien dari jarak jauh.</p>
+      <div class="tombol-baris">
+        <a class="btn" href="#fitur">Lihat fitur</a>
+        <a class="btn garis" href="#demo">Lihat demonstrasi</a>
+      </div>
+    </div>
+    <div class="kolase" data-group>
+      <img data-kartu src="img/purwarupa 2.jpeg" alt="Purwarupa IngPlus pada tiang infus">
+      <img data-kartu src="img/dashboard blynk.jpeg" alt="Purwarupa IngPlus pada tiang infus">
+      <img data-kartu src="img/max30102.jpeg" alt="Purwarupa IngPlus pada tiang infus">
+    </div>
+  </div>
+</section>
+
+<!-- Tim -->
+<section class="teal" id="tim">
+  <div class="wrap">
+    <h2 data-split>Meet Our <em>Team</em></h2>
+    <div class="tim" data-group>
+      <!-- Foto: ganti <div class="foto">MA</div> dengan <img class="foto" src="img/maulana.jpg" alt="Maulana Alfarizki"> -->
+      <article class="orang" data-kartu><h3>Maulana Alfarizki</h3><p>H1A022017</p></article>
+      <article class="orang" data-kartu><h3>Noviana Sari Rahmadani</h3><p>H1A023014</p></article>
+      <article class="orang" data-kartu><h3>Nellya Diniasri</h3><p>H1A023043</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Deskripsi -->
+<section>
+  <div class="wrap sempit">
+    <h2 data-split>Deskripsi <em>Project</em></h2>
+    <p class="isi">Perawat memantau banyak pasien sekaligus, sehingga kondisi infus dan pasien bisa terlambat diketahui. IngPlus membaca berat infus, tetesan, detak jantung, dan saturasi oksigen (SpO₂) dengan satu mikrokontroler ESP32. Datanya tampil di dashboard Blynk, dan peringatan dikirim ke Telegram saat ada kondisi di luar batas normal. Proyek ini dikembangkan bersama mitra kami, Puskesmas 1 Kembaran, Banyumas.</p>
+  </div>
+</section>
+
+<!-- Tujuan dan manfaat -->
+<section class="gelap">
+  <div class="wrap">
+    <h2 data-split>Tujuan dan <em>Manfaat</em></h2>
+    <div class="dua" data-group>
+      <article class="kartu" data-kartu><h3>Tujuan</h3>
+        <ul>
+          <li>Merancang sistem monitoring infus berbasis IoT yang memantau volume cairan infus secara real-time.</li>
+          <li>Mengembangkan sistem yang mendeteksi detak jantung dan SpO₂ pasien.</li>
+          <li>Memungkinkan tenaga medis memantau infus dan parameter vital serta menerima notifikasi lewat smartphone.</li>
+        </ul></article>
+      <article class="kartu" data-kartu><h3>Manfaat</h3>
+        <ul>
+          <li>Membantu tenaga medis memantau infus, detak jantung, dan SpO₂ dengan lebih mudah dan efisien.</li>
+          <li>Mengurangi risiko keterlambatan penanganan akibat infus habis atau perubahan kondisi pasien.</li>
+          <li>Memungkinkan pemantauan real-time melalui smartphone.</li>
+        </ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- Fitur -->
+<section id="fitur">
+  <div class="wrap">
+    <h2 data-split class="tengah">Amazing <em>Features</em></h2>
+    <div class="tiga" data-group>
+      <article class="kartu fitur" data-kartu><span class="ikon" aria-hidden="true">📑</span><h3>4 Parameter dalam 1 Sistem</h3><p>Memantau sisa cairan infus, tetesan, detak jantung, dan SpO₂ pasien sekaligus dengan satu ESP32.</p></article>
+      <article class="kartu fitur" data-kartu><span class="ikon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Dashboard Real-Time di Blynk</h3><p>Data sensor tampil langsung di smartphone atau komputer, sehingga kondisi bisa dipantau tanpa berada di samping pasien.</p></article>
+      <article class="kartu fitur" data-kartu><span class="ikon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><h3>Notifikasi Otomatis via Telegram</h3><p>Peringatan terkirim saat infus kurang dari 50 mL, tetesan tidak terdeteksi, atau detak jantung dan SpO₂ di luar batas normal.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Skematik -->
+<section class="teal">
+  <div class="wrap">
+    <h2 data-split>Schematic <em>Project</em></h2>
+    <p class="isi" style="max-width:none">Sambungan ESP32 dengan load cell + HX711, sensor inframerah, dan modul MAX30102.</p>
+    <div class="skema-baris" data-group>
+      <figure class="skema" data-kartu><img src="img/skematik.jpg" alt="Skematik rangkaian IngPlus"></figure>
+      <figure class="skema" data-kartu><img src="img/komponen di box.jpeg" alt="Komponen di dalam box"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Demonstrasi -->
+<section id="demo">
+  <div class="wrap">
+    <h2 data-split class="tengah">Demonstrasi <em>Product</em></h2>
+    <div class="tiga" data-group>
+      <article class="kartu demo" data-kartu><h3>Google Drive</h3><p>Dokumen Capstone Project.</p>
+        <!-- Ganti # dengan link Google Drive -->
+        <a class="btn" href="https://drive.google.com/drive/folders/1qiBCNkddpGVEck_D2l2m9cLTrT5NV9Lf" target="_blank" rel="noopener">Buka Drive</a></article>
+      <article class="kartu demo" data-kartu><h3>Video</h3><p>Video demonstrasi IngPlus.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1LjrM7XFWRh4XDR83W7fZN4gzwlI-l-pQ/view?usp=sharing" target="_blank" rel="noopener">Buka Video</a></article>
+      <article class="kartu demo" data-kartu><h3>Poster</h3><p>Poster IngPlus.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1yd3IWRSadck56aQ4-RHPduz8f8hEwkdC/view?usp=drive_link" target="_blank" rel="noopener">Buka Poster</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- Kesimpulan -->
+<section class="gelap">
+  <div class="wrap sempit">
+    <h2 data-split>Conclusion</h2>
+    <p class="isi">Dari pengujian black box, IngPlus berhasil membaca berat cairan infus (± 500 mL pada kantong uji), membaca detak jantung dan SpO₂, menampilkan data di Blynk, dan mengirim notifikasi peringatan ke Telegram. Komunikasi antara ESP32, Blynk, dan Telegram berjalan baik. Pengujian deteksi tetesan, antarmuka Blynk, serta akurasi terhadap alat acuan masih dilengkapi. IngPlus merupakan purwarupa dan tidak digunakan untuk keputusan klinis pada pasien nyata.</p>
+  </div>
+</section>
+
+<!-- Galeri -->
+<section>
+  <div class="wrap">
+    <h2 data-split class="tengah">IngPlus <em>Gallery</em></h2>
+  </div>
+  <div class="galeri" id="galeri" tabindex="0" aria-label="Galeri foto IngPlus" data-lenis-prevent-wheel>
+    <figure><img src="img/purwarupa 2.jpeg" alt="Purwarupa IngPlus" loading="lazy"><figcaption>Purwarupa pada tiang infus</figcaption></figure>
+    <figure><img src="img/max30102.jpeg" alt="Purwarupa Max30102" loading="lazy"><figcaption>Purwarupa Max30102</figcaption></figure>
+    <figure><img src="img/dashboard blynk.jpeg" alt="Dashboard Blynk" loading="lazy"><figcaption>Dashboard Blynk</figcaption></figure>
+    <figure><img src="img/notifikasi telegram.png" alt="Notifikasi Telegram" loading="lazy"><figcaption>Notifikasi peringatan di Telegram</figcaption></figure>
+    <figure><img src="img/desain_3d_penjepit_MAX30102_hitam.png" alt="Desain Max30102" loading="lazy"><figcaption>Desain 3D penjepit MAX30102</figcaption></figure>
+    <figure><img src="img/dokumentasi komponen.jpeg" alt="Dokumentasi Komponen" loading="lazy"><figcaption>Dokumentasi Pemasangan Komponen</figcaption></figure>
+    <figure><img src="img/ir.jpeg" alt="Sensor Infrared pada Drip Chamber" loading="lazy"><figcaption>Sensor Infrared pada Drip Chamber</figcaption></figure>
+    <figure><img src="img/komponen di box.jpeg" alt="Box Komponen" loading="lazy"><figcaption>Layout Box Komponen</figcaption></figure>
+    <figure><img src="img/sistem.jpg" alt="Gambaran sistem" loading="lazy"><figcaption>Gambaran umum sistem</figcaption></figure>
+    <figure><img src="img/mitra-puskesmas.jpg" alt="Mitra Puskesmas 1 Kembaran" loading="lazy"><figcaption>Mitra: Puskesmas 1 Kembaran, Banyumas</figcaption></figure>
+  </div>
+  <div class="panah">
+    <button type="button" id="kiri" aria-label="Foto sebelumnya">&#8249;</button>
+    <button type="button" id="kanan" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section class="teal kontak-sec" id="kontak">
+  <div class="wrap sempit tengah">
+    <h2 data-split>Contact <em>Us</em></h2>
+    <ul class="kontak" data-group>
+      <li data-kartu><small>Noviana Sari Rahmadani</small><a href="mailto:novianasari.rahmadani@mhs.unsoed.ac.id">novianasari.rahmadani@mhs.unsoed.ac.id</a></li>
+      <li data-kartu><small>Nellya Diniasri</small><a href="mailto:nellya.diniasri@mhs.unsoed.ac.id">nellya.diniasri@mhs.unsoed.ac.id</a></li>
+      <li data-kartu><small>Maulana Alfarizki</small><a href="mailto:maulana.alfarizki@mhs.unsoed.ac.id">maulana.alfarizki@mhs.unsoed.ac.id</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Grup E Capstone Project, Teknik Elektro, Fakultas Teknik, Universitas Jenderal Soedirman</div></footer>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/motion.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
